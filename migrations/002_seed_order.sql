@@ -1,0 +1,15 @@
+update messages set created_at = timestamptz '2026-01-01 12:00:01+00' where id = 'seed-ve-1';
+update messages set created_at = timestamptz '2026-01-01 12:00:02+00' where id = 'seed-ve-2';
+update messages set created_at = timestamptz '2026-01-01 12:00:03+00' where id = 'seed-ve-3';
+update messages set created_at = timestamptz '2026-01-01 12:00:01+00' where id = 'seed-btc-1';
+update messages set created_at = timestamptz '2026-01-01 12:00:02+00' where id = 'seed-btc-2';
+update messages set created_at = timestamptz '2026-01-01 12:00:03+00' where id = 'seed-btc-3';
+update messages set created_at = timestamptz '2026-01-01 12:00:01+00' where id = 'seed-p2p-1';
+update messages set created_at = timestamptz '2026-01-01 12:00:02+00' where id = 'seed-p2p-2';
+update messages set created_at = timestamptz '2026-01-01 12:00:03+00' where id = 'seed-p2p-3';
+update messages set created_at = timestamptz '2026-01-01 12:00:01+00' where id = 'seed-meme-1';
+update messages set created_at = timestamptz '2026-01-01 12:00:02+00' where id = 'seed-meme-2';
+update messages set created_at = timestamptz '2026-01-01 12:00:03+00' where id = 'seed-meme-3';
+update messages set created_at = timestamptz '2026-01-01 12:00:01+00' where id = 'seed-gen-1';
+update messages set created_at = timestamptz '2026-01-01 12:00:02+00' where id = 'seed-gen-2';
+update messages set created_at = timestamptz '2026-01-01 12:00:03+00' where id = 'seed-gen-3';

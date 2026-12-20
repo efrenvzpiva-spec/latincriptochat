@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: latincriptochat
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: latincriptochat-db
+          property: connectionString
+      - key: DONATION_USDT_TRC20
+        sync: false
+      - key: DONATION_BINANCE_PAY_ID
+        sync: false
+      - key: DONATION_LIGHTNING
+        sync: false
+      - key: CONTACT_HANDLE
+        sync: false
+
+databases:
+  - name: latincriptochat-db
+    plan: free
+    databaseName: latincriptochat
